@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Список производителей</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f7f7f7;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .logo {
+            width: 160px;
+            height: 160px;
+            object-fit: contain;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .desc {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #007bff;
+            color: #fff;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #005fcc;
+        }
+		body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f7f7f7;
+    </style>
+</head>
+<body>
+    <h1>Список производителей</h1>
+    <div class="grid">
+	
+        <div class="card">
+            <img class="logo" src="https://cdn.optipic.io/site-105708/temp_images/logo.png" alt="Мебельное производство СКА" />
+            <div class="title">Мебельное производство &laquo;СКА&raquo;</div>
+            <div class="desc">СКА выпускает корпусную мебель для дома: шкафы-купе, кухни, гардеробные, прихожие, стенки и комоды. Производство ориентировано на современные решения, качественные материалы и функциональные конструкции.</div>
+            <a class="btn" href="https://ska-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://kurazh-mebel.ru/upload/CMax/474/4749d935fc01c6c9ca5c88b1518ad31a.png" alt="Мебельная фабрика Кураж" />
+            <div class="title">Мебельная фабрика &laquo;Кураж&raquo;</div>
+            <div class="desc">Кураж мебель производит современные диваны, кресла, пуфы и модульные комплекты. Фабрика предлагает разные механизмы трансформации, прочные каркасы и широкий выбор тканей для комфортного оформления дома.</div>
+            <a class="btn" href="https://kurazh-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="http://mlk-mebel.ru/wp-content/uploads/logo-mlk.jpg" alt="Мебельная фабрика МЛК" />
+            <div class="title">Мебельная фабрика &laquo;МЛК&raquo;</div>
+            <div class="desc">МЛК предлагает корпусную и мягкую мебель: кухни, спальни, гостиные, прихожие и детские. В ассортименте шкафы, кровати, диваны и модули, выполненные в современном стиле и подходящие для разных интерьеров.</div>
+            <a class="btn" href="https://mlk-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebel-impex.ru/images/logos/top-logo.png" alt="Мебельная фабрика Мебель Импекс" />
+            <div class="title">Мебельная фабрика &laquo;Мебель Импекс&raquo;</div>
+            <div class="desc">Мебель Импэкс — производит мягкую и садовую мебель для отдыха и комфорта: в ассортименте - кресла - качалки, кресла - реклайнеры, пуфы, плетёную мебель из ротанга, раскладные сидения, элементы для дачи и отдыха.</div>
+            <a class="btn" href="https://mebel-impex.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://kvartet58.ru/wp-content/uploads/2022/08/logo-1.png" alt="Мебельная фабрика Квартет" />
+            <div class="title">Мебельная фабрика &laquo;Квартет&raquo;</div>
+            <div class="desc">Квартет — выпускает корпусную и мягкую мебель: кухни, прихожие, шкафы-купе, гостиные, детские, спальни, диваны и кресла. Широкий ассортимент для дома и офиса; стильные и практичные решения под любой интерьер.</div>
+            <a class="btn" href="https://kvartet58.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://rivalli.ru/bitrix/templates/r1/img/%D1%80%D0%B8%D0%B2%D0%B0%D0%BB%D0%BB%D0%B8.jpg" alt="Мебельная компания Ривалли" />
+            <div class="title">Мебельная компания &laquo;Ривалли&raquo;</div>
+            <div class="desc">Ривалли — ассортимент: мягкая мебель на металлокаркасе: диваны‑чехловые, кресла, пуфы; а также кровати, матрасы и корпусная мебель — широкий выбор мягкой и спальной мебели.</div>
+            <a class="btn" href="https://rivalli.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://static.tildacdn.com/tild3636-3331-4732-b365-643334323463/c85f1b69-421a-498f-b.svg" alt="Мебельная компания Форрест" />
+            <div class="title">Мебельная компания &laquo;Форрест&raquo;</div>
+            <div class="desc">Форрест Маркет — выпускает мягкую и спальную мебель: диваны, кровати и матрасы. Делают как стандартные, так и под заказ, с возможностью индивидуальных размеров; доставка по России и СНГ.</div>
+            <a class="btn" href="https://forrest.market/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://everly-mebel.ru/assets/tpl/img/webp/logo--header.webp" alt="Фабрика диванов Эверли" />
+            <div class="title">Фабрика диванов &laquo;Эверли&raquo;</div>
+            <div class="desc">"Эверли — производит мягкую мебель: диваны (угловые и прямые), кресла и модульные системы. Широкий выбор обивок и наполнения, доставка по России, гибкие условия сотрудничества.</div>
+            <a class="btn" href="https://everly-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://tdbravomebel.ru/img/logotip.png" alt="Мебельная фабрика Браво" />
+            <div class="title">Мебельная фабрика &laquo;Браво&raquo;</div>
+            <div class="desc">Браво — предлагает корпусную, мягкую мебель и изделия из массива: кровати из массива сосны, шкафы, корпусную мебель, мягкую мебель, спальные гарнитуры, мебель для детских, гостиных, кухонь.</div>
+            <a class="btn" href="https://tdbravomebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://www.e-1.ru/upload/CMax/b03/logo.svg" alt="Мебельная компания Е1" />
+            <div class="title">Мебельная компания &laquo;Е1&raquo;</div>
+            <div class="desc">Е1 — производит корпусную мебель и шкафы‑купе под заказ: шкафы‑купе, гардеробные и встроенные системы хранения. Фабрика использует серийное и на заказ производство, гарантия качества, широкий выбор моделей и вариантов отделки</div>
+            <a class="btn" href="https://www.e-1.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://cdn1.ozonusercontent.com/s3/product-service-meta-media/49b88860-3319-4287-9cac-f29c6b1e1c03.jpg" alt="Мебельная компания Анрекс" />
+            <div class="title">Мебельная компания &laquo;Анрекс&raquo;</div>
+            <div class="desc">ANREX — выпускает корпусную мебель: спальни, гостиные, прихожие, детские, офисные кабинеты; шкафы‑купе, комоды, кровати и модульные системы — широкий ассортимент мебели для дома.</div>
+            <a class="btn" href="https://anrex.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://gorizontmebel.ru/local/templates/gorizontmebel/img/logo-index.svg" alt="Мебельная Фабрика Горизонт" />
+            <div class="title">Мебельная Фабрика &laquo;Горизонт&raquo;</div>
+            <div class="desc">Горизонт — производит корпусную мебель: кухни, спальни, гостиные, прихожие, детские и шкафы-купе; широкий выбор корпусных решений из ДСП/MDF, доступные цены, готовые гарнитуры и мебель для дома.</div>
+            <a class="btn" href="https://gorizontmebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://vash-den.com/upload/CMax/ecb/yzjvdubrqn0ofxs2dsd166kzxm86mn11/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%20%D0%92%D0%90%D0%A8%20%D0%94%D0%95%D0%9D%D0%AC%20+%20%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B82.svg" alt="Фабрика мебели Ваш День" />
+            <div class="title">Фабрика мебели &laquo;Ваш День&raquo;</div>
+            <div class="desc">Ваш День — производит мягкую и корпусную мебель: диваны, кресла, пуфы, кровати, шкафы и модули для спален, гостиных и прихожих; широкий выбор дизайнов, множество салонов по России, проверенное качество.</div>
+            <a class="btn" href="https://vash-den.com/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://lerom.ru/images/logo.svg" alt="Мебельная компания Лером" />
+            <div class="title">Мебельная компания &laquo;Лером&raquo;</div>
+            <div class="desc">Лером — производит корпусную модульную мебель для дома: гостиные, спальни, детские, прихожие, шкафы‑купе и гарнитуры; современный дизайн, широкий ассортимент готовых решений и модулей под разный интерьер.</div>
+            <a class="btn" href="https://lerom.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://santan-company.ru/wp-content/themes/pxtn_v1/santana/assets/public/images/logo.svg" alt="Мебельная компания Сантан" />
+            <div class="title">Мебельная компания &laquo;Сантан&raquo;</div>
+            <div class="desc">САНТАН — выпускает корпусную мебель сегмента эконом+: кухни, спальни, прихожие, гостиные, шкафы‑купе и гарнитуры; широкий модельный ряд, доступные цены и широкий выбор решений для дома.</div>
+            <a class="btn" href="https://santan-company.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebelmarket31.ru/local/templates/main/static/assets/media/logo/logo.svg" alt="Мебельная Фабрика Мебель-Маркет" />
+            <div class="title">Мебельная фабрика &laquo;Мебель-Маркет&raquo;</div>
+            <div class="desc">МебельМаркет — выпускает корпусную мебель для дома: спальни, гостиные, прихожие, кухни, шкафы‑купе, гарнитуры, комоды и тумбы; широкий ассортимент корпусных решений по доступным ценам.</div>
+            <a class="btn" href="https://mebelmarket31.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mkmir.com/ssl/u/pic/82/697746cee711e9922b98de9be48ef7/-/%D0%9B%D0%9E%D0%93%D0%9E%D0%B3%D0%BE.jpg" alt="Мебельная Фабрика Мир" />
+            <div class="title">Мебельная фабрика &laquo;Мир&raquo;</div>
+            <div class="desc">МИР — производит корпусную мебель для дома: кухни, спальни, гостиные, детские, прихожие и шкафы‑купе; широкий ассортимент модульных систем, гарнитуров и корпусной мебели для разных комнат.</div>
+            <a class="btn" href="https://www.mkmir.com/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebel-m31.ru/images/feature_variant/1/cbda384fba0d5b1e06ab8bdf2894050a.jpg" alt="Мебельная Фабрика Союз-Мебель" />
+            <div class="title">Мебельная фабрика &laquo;Союз-Мебель&raquo;</div>
+            <div class="desc">Союз Мебель — производит корпусную мебель: спальни, гостиные, детские, прихожие, шкафы‑купе и гарнитуры; широкий выбор модульных систем для дома по доступным ценам.</div>
+            <a class="btn" href="https://bel-souzmebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebel-era.ru/wp-content/themes/clean-template-one/images/logo.png" alt="Мебельная компания ЭРА" />
+            <div class="title">Мебельная компания &laquo;ЭРА&raquo;</div>
+            <div class="desc">ЭРА — производит корпусную мебель: кухни, спальни, гостиные, прихожие, шкафы‑купе, гарнитуры, а также мебель для столовых и детских комнат; широкий ассортимент модульных решений для дома.</div>
+            <a class="btn" href="https://mebel-era.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://cdn.dreamjob.ru/employer/142581/675c5705e7856kNqyBD.webp" alt="Мебельная компания BTS" />
+            <div class="title">Мебельная компания &laquo;BTS&raquo;</div>
+            <div class="desc">BTS — производитель корпусной мебели: шкафы‑купе, кухни, спальни, прихожие, гостиные, модульные гарнитуры, комоды и стеллажи; широкий ассортимент более 1600 моделей для дома.</div>
+            <a class="btn" href="https://btsmebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://sv-mebel.ru/images/logo.svg" alt="Мебельная фабрика SV-Мебель" />
+            <div class="title">Мебельная фабрика &laquo;SV-Мебель&raquo;</div>
+            <div class="desc">SV Мебель — выпускает корпусную мебель для дома: кухни, спальни, гостиные, прихожие, детские, шкафы-купе и гарнитуры; широкий ассортимент модульных систем и готовых решений для разных комнат.</div>
+            <a class="btn" href="https://sv-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://www.sonic-penza.ru/img/about-logo.png" alt="Мебельная компания SON&C" />
+            <div class="title">Мебельная компания &laquo;SON&C&raquo;</div>
+            <div class="desc">Son & С — производит корпусную мебель: кухни, шкафы‑купе, прихожие, шкафы, корпусные гарнитуры и мебель для домов; широкий ассортимент корпусных решений и возможность изготовления на разные размеры.</div>
+            <a class="btn" href="https://www.sonic-penza.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://мебель-выбор.рф/img/m/12.jpg" alt="Мебельная фабрика МилСон" />
+            <div class="title">Мебельная фабрика &laquo;МилСон&raquo;</div>
+            <div class="desc">МилСон — производит металлические и комбинированные кровати: односпальные, полуторные и двуспальные, а также двухъярусные кровати для детей и взрослых; акцент на прочность, долговечность и доступные цены.</div>
+            <a class="btn" href="https://milson-mebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebel-galaxy.ru/upload/CLite/c12/kj6adi6o6vteibeq014hvzpr2xg5ee1h.png" alt="Мебельная фабрика Гелакси" />
+            <div class="title">Мебельная фабрика &laquo;Гэлакси&raquo;</div>
+            <div class="desc">GALAXY — производит мягкую и корпусную мебель: диваны, кровати, матрасы и мягкую мебель для дома и офиса; широкий ассортимент таких товаров, серийное производство и доставка по России.</div>
+            <a class="btn" href="https://mebel-galaxy.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://grand-outlet.ru/upload/iblock/632/6326354f22b3ff332a95848222e088de.png" alt="Мебельная фабрика Орматэк" />
+            <div class="title">Мебельная фабрика &laquo;Орматэк&raquo;</div>
+            <div class="desc">Ormatek — предлагает матрасы, кровати, мягкую и корпусную мебель: диваны, кресла, кровати, комоды и аксессуары для сна и интерьера. Широкий ассортимент товаров для сна и мебели, включая мебель для спален и гостиной.</div>
+            <a class="btn" href="https://ormatek.com/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://costamebel.ru/img/logo_new.png" alt="Мебельная фабрика Коста" />
+            <div class="title">Мебельная фабрика &laquo;Коста&raquo;</div>
+            <div class="desc">Costa Мебель — предлагает мягкую и спальную мебель: кровати, диваны, матрасы, а также сопутствующие изделия: тумбы и пуфы; ассортимент рассчитан на разные потребности — от индивидуального до стандартного.</div>
+            <a class="btn" href="https://costamebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://cdn.askona.ru/local/templates/assets/img/header/askona_bd.svg" alt="Мебельная фабрика Аскона" />
+            <div class="title">Мебельная фабрика &laquo;Аскона&raquo;</div>
+            <div class="desc">Аскона — производит матрасы, кровати, диваны, ортопедические и спальные позиции, а также мягкую и корпусную мебель. Основной акцент на комфорт сна и широкий ассортимент: от матрасов до мебели для спальни.</div>
+            <a class="btn" href="https://www.askona.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://avatars.mds.yandex.net/i?id=36b94a52deda5fbeb7c974f5c577261453f74eaa-16999685-images-thumbs&n=13" alt="Мебельная фабрика Дарвин-Слип" />
+            <div class="title">Мебельная фабрика &laquo;Дарвин-Слип&raquo;</div>
+            <div class="desc">DarwinSleep — предлагает матрасы, кровати и мебель для спальни и сна: матрасы и основания, мягкие и корпусные кровати, аксессуары для комфортного сна; ассортимент ориентирован на удобство и отдых.</div>
+            <a class="btn" href="https://darwinsleep.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://acgi.ru/upload/resize_cache/iblock/dde/520_380_2/ddeaecb6e7b130d22af5a1ef32522265.png" alt="Мебельная фабрика Блум-Бэйби" />
+            <div class="title">Мебельная фабрика &laquo;Блум-Бэйби&raquo;</div>
+            <div class="desc">Boom Baby — российский производитель детских матрасов и аксессуаров для сна: матрасы, наматрасники, товары для новорождённых и подростков; широкий ассортимент экологичных, сертифицированных изделий.</div>
+            <a class="btn" href="https://boom-baby.org/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://cdn.dachamebel.com/files/imgs/dam/dachamebel_logo-1x1.jpg" alt="Мебельная фабрика Дача-Мебель" />
+            <div class="title">Мебельная фабрика &laquo;Дача-Мебель&raquo;</div>
+            <div class="desc">Дача-Мебель — предлагает садовую и дачную мебель: кресла‑качалки, шезлонги, плетёные кресла и диваны, столы, лавочки, подвесные кресла, мебель из ротанга, дерева, металла и пластика — хороший выбор для дачи и загородного отдыха.</div>
+            <a class="btn" href="https://dachamebel.com/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://factor-russia.ru/image/data/SliderImg/slider01.jpg" alt="Мебельное производство Factor-Russia" />
+            <div class="title">Мебельное производство &laquo;Factor-Russia&raquo;</div>
+            <div class="desc">FACTOR — производитель офисных кресел и стульев: кресла для рабочих мест, посетителей и руководителей; также выпускают стулья и кресла для домашнего кабинета, мебель для офиса и общественных пространств.</div>
+            <a class="btn" href="https://factor-russia.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://www.stolberi.ru/upload/resize_cache/nextype.magnet/757/300_300_1/image-_14_.png" alt="Мебельное производство СтолБери" />
+            <div class="title">Мебельная фабрика &laquo;СтолБери&raquo;</div>
+            <div class="desc">СтолБери — предлагает широкий выбор столов и стульев, обеденные группы, мебель для кухни и столовой: кухонные комплекты, стулья, столы (включая массив, МДФ/ЛДСП и стекло), комплектную мебель для кухни и столовой.</div>
+            <a class="btn" href="https://www.stolberi.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebel-m.redkit.ru/upload/iblock/0ab/0abc04a93a1faeb4778db4fd5d41ff98.jpg" alt="Мебельная фабрика Виста" />
+            <div class="title">Мебельная фабрика &laquo;Виста&raquo;</div>
+            <div class="desc">ВИСТА — производитель мебели оптом: столы, стулья, табуреты, барные стулья, банкетки, диваны и кресла; широкий ассортимент мебели для дома, кафе и ресторанов, разнообразие стилей, прочные материалы и удобные решения.</div>
+            <a class="btn" href="https://www.vistamebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://static.tildacdn.com/tild3761-3837-4131-b738-336230353834/__.png" alt="Мебельное производство Столешников" />
+            <div class="title">Мебельное производство &laquo;Столешников&raquo;</div>
+            <div class="desc">Stoleshnikov — производит столы и стулья: обеденные группы, кухонные столы, металлические и MDF/ЛДСП‑модели, табуреты и комплектную мебель для кухонь и столовых. Современный стиль и опт/розница.</div>
+            <a class="btn" href="https://www.stoleshnikov18.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://cdn-ru.bitrix24.ru/b4243987/landing/e37/e3759396dfd17cb9b05f2e771b01752b/1_1x.png" alt="Мебельная фабрика Ваша Мебель" />
+            <div class="title">Мебельная фабрика &laquo;Ваша Мебель&raquo;</div>
+            <div class="desc">Ваша Мебель — производит столы и стулья, комплектную кухонную и обеденную мебель; ассортимент рассчитан на столы, стулья и обеденные группы для дома и кухни.</div>
+            <a class="btn" href="https://vmopt.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://www.mebhome.ru/imgup/Stol_SO-2_razdvighnoy_784797_1729847681e4b3b7053c0a9d9009b2919b3ca712d7.jpg" alt="Мебельная фабрика Красный Холм" />
+            <div class="title">Мебельная фабрика &laquo;Красный Холм&raquo;</div>
+            <div class="desc">Красный Холм — выпускает деревянную мебель из массива: обеденные столы, стулья, табуреты и банкетки; изделия из березы и бука, рассчитаны на дома и гостиницы — надёжное дерево, классика в стиле массива.</div>
+            <a class="btn" href="https://www.khmebel.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mebelkit.ru/bitrix/templates/webrussia/assets/images/logo.png" alt="Мебельная фабрика Мебель-Кит" />
+            <div class="title">Мебельная фабрика &laquo;Мебель-Кит&raquo;</div>
+            <div class="desc">Мебель-Кит — предлагает мебель для дома и кухни: обеденные столы, стулья (в том числе кухонные и металлические), барные стулья и комплектные группы для столовых. Широкий ассортимент мебели для кухни и столовой.</div>
+            <a class="btn" href="https://mebelkit.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://mirstul.ru/img/logo.svg" alt="Мебельное производство СКА" />
+            <div class="title">Мебельная фабрика &laquo;Мир Стульев&raquo;</div>
+            <div class="desc">Мир Стульев — специализируется на мебели: стулья, табуреты, обеденные и барные модели, столы, кухонные уголки; ассортимент рассчитан на дома, кафе, рестораны и столовые — надёжные и удобные решения.</div>
+            <a class="btn" href="https://mirstul.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://v-moll.ru/app/uploads/2023/05/b7dd69e93aed00b51c18430b85c40168.webp" alt="Мебельная фабрика Оримэкс" />
+            <div class="title">Мебельная фабрика &laquo;Оримэкс&raquo;</div>
+            <div class="desc">ОРИМЭКС — производит мебель из массива дуба и бука: столы, обеденные группы, стулья, кресла, табуреты и мебель для кухни и столовой; изделия из прочного массива, рассчитанные на длительную службу и классический интерьер.</div>
+            <a class="btn" href="https://www.orimex.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://rial058.ru/wp-content/uploads/2025/10/logo_rial.jpg" alt="Мебельная фабрика Риал" />
+            <div class="title">Мебельная фабрика &laquo;Риал&raquo;</div>
+            <div class="desc">Риал — производит столы и стулья, а также корпусную мебель для дома: кухонные и обеденные группы, столы, стулья и комплектную мебель. Широкий ассортимент недорогой и функциональной мебели для кухни и столовой.</div>
+            <a class="btn" href="https://rial058.ru" target="_blank">Перейти на сайт</a>
+		</div>
+		
+        <div class="card">
+            <img class="logo" src="https://rirom.ru/wp-content/uploads/2025/04/cropped-Logo_RIROM-kopiya-2-kopiya.png" alt="Мебельная фабрика Риром" />
+            <div class="title">Мебельная фабрика &laquo;Риром&raquo;</div>
+            <div class="desc">RiRom — выпускает обеденные и кухонные группы: столы и стулья на окрашенном или хромированном металлокаркасе, кухонные уголки и мебель для столовых зон; серийное производство и большой выбор моделей.</div>
+            <a class="btn" href="https://rirom.ru/" target="_blank">Перейти на сайт</a>
+		</div>
+			
+		<div class="card">
+            <img class="logo" src="https://static.insales-cdn.com/files/1/3210/21048458/original/newlogo_b53b7059ccb0a03d86431e7c67aef626.png" alt="Мебельная компания Табурет" />
+            <div class="title">Мебельная компания &laquo;Табурет&raquo;</div>
+            <div class="desc">Табурет — производит стулья, табуреты, барные стулья и комплектную мебель для кухни и столовой; широкий ассортимент столовых групп и недорогих решений для дома и кафе.</div>
+            <a class="btn" href="https://www.taburet.shop/" target="_blank">Перейти на сайт</a>
+		</div>
+	
+	    <div class="card">
+            <img class="logo" src="https://fursamebel.ru/assets/images/Fursa-logo.svg" alt="Мебельная фабрика Фурза" />
+            <div class="title">Мебельная фабрика &laquo;Фурза&raquo;</div>
+            <div class="desc">Fursa — производит корпусную и мягкую мебель для дома и офиса: шкафы, комоды, кровати, диваны, кресла и стенки; широкий ассортимент мебели для жилых помещений и общественных пространств.</div>
+            <a class="btn" href="https://fursamebel.ru/" target="_blank">Перейти на сайт</a>
+		</div>
+		
+		<div class="card">
+            <img class="logo" src="https://ekomebel.com/upload/CMax/9d4/7cd6ghpb8bll59w93e5dpxb5giwpciwf.png" alt="Мебельная фабрика Эко Мебель" />
+            <div class="title">Мебельная фабрика &laquo;Эко Мебель&raquo;</div>
+            <div class="desc">Экомебель — российская фабрика, производящая корпусную мебель и кухни на заказ: кухни, шкафы, гардеробные, корпусные гарнитуры, мебель для ванных, гостиных и прихожих; используют экологичные материалы, широкий модельный ряд и разнообразие ценовых сегментов.</div>
+            <a class="btn" href="https://ekomebel.com/" target="_blank">Перейти на сайт</a>
+		</div>
+		
+		<div class="card">
+            <img class="logo" src="https://static.tildacdn.com/tild6331-3662-4635-a535-626266656331/photo.svg" alt="Мебельная фабрика ВВ Мебель" />
+            <div class="title">Мебельная фабрика &laquo;ВВ Мебель&raquo;</div>
+            <div class="desc">ВВ Мебель — производит мебель на металлокаркасе: столы, стулья и кресла для дома, кухни и общественных пространств; недорогие и прочные решения для массового спроса.</div>
+            <a class="btn" href="http://xn--90abamb0bd6k.xn--p1ai/" target="_blank">Перейти на сайт</a>
+		</div>
+		
+		<div class="card">
+            <img class="logo" src="https://erawood.ru/img/logo.jpg" alt="Мебельная фабрика ЭраВуд"/>
+            <div class="title">Мебельная фабрика &laquo;ЭраВуд&raquo;</div>
+            <div class="desc">EraWood — производит столы из натурального дерева и шпона: раздвижные и стационарные, круглые, прямоугольные и овальные; широкий выбор моделей для столовых, кухонь и гостиных.</div>
+            <a class="btn" href="https://erawood.ru/" target="_blank">Перейти на сайт</a>
+		</div>
+		
+		<div class="card">
+            <img class="logo" src="https://darinameb.ru/thumb/2/PDlnsyNnrzLaKbVNw4ih8w/450r/d/darina_mebel_logo.png" alt="Мебельная фабрика Дарина Мебель" />
+            <div class="title">Мебельная фабрика &laquo;Дарина Мебель&raquo;</div>
+            <div class="desc">Дарина Мебель — производит корпусную мебель: спальни, детские, шкафы‑купе, буфеты, шкафы и комоды; а также столы, стулья, кухонные уголки и малые формы.</div>
+            <a class="btn" href="https://darinameb.ru/" target="_blank">Перейти на сайт</a>
+		</div>
+		
+		<div class="card">
+            <img class="logo" src="https://static.tildacdn.com/tild6634-6661-4236-b330-316137353334/70ad850f-110b-4a11-b.png" alt="Сантехника Ривер" />
+            <div class="title">Сантехника &laquo;Ривер&raquo;</div>
+            <div class="desc">River — предлагает товары для ванных комнат: душевые кабины, ванны, раковины, смесители, полотенцесушители и аксессуары; широкий ассортимент решений для ванной и санузлов.</div>
+            <a class="btn" href="https://riveropt.ru/" target="_blank">Перейти на сайт</a>
+		</div>
+			
+			<div class="card">
+            <img class="logo" src="https://www.glanzstein.ru/assets/img/GLANZ_brown.png" alt="Мраморные продукты GLANZ" />
+            <div class="title">Мраморные продукты &laquo;GLANZ&raquo;</div>
+            <div class="desc">GLANZ — производит мойки из искусственного камня: кухонные и универсальные, в глянцевом и матовом исполнении; широкий выбор моделей, разнообразие серий и цветовых решений, изделия из литого камня.</div>
+            <a class="btn" href="https://www.glanzstein.ru/index.php" target="_blank">Перейти на сайт</a>
+        </div>
+		
+		<div class="card">
+            <img class="logo" src="https://ulgran.ru/upload/CMax/30f/ndqbcuwgbir005vcmo7h0nd415e4c5cu.png" alt="Каменные мойки ULGRAN" />
+            <div class="title">Каменные мойки &laquo;ULGRAN&raquo;</div>
+			<div class="desc">ULGRAN — производит кухонные мойки и раковины из композита и искусственного камня: мойки для кухни, раковины для ванной, смесители и комплектующие; несколько линеек — Classic, Quartz, Steel — широкий выбор моделей для дома и кухни.</div>
+            <a class="btn" href="https://ulgran.ru/" target="_blank">Перейти на сайт</a>
+        </div>
+</body>
+</html>
+
